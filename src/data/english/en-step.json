@@ -1,0 +1,33 @@
+{
+   "multistep_form": [
+      {
+         "step": 1,
+         "question": "Choose your gender",
+         "answers": ["Male", "Female"]
+      },
+      {
+         "step": 2,
+         "question": "Choose your solution",
+         "answers": [
+            "Bariatric surgery",
+            "Gastric Balloon",
+            "Gastric Band",
+            "Gastric Sleeve",
+            "Gastric Bypass",
+            "I would like to know more about all of them"
+         ]
+      },
+      {
+         "step": 3,
+         "question": "Your Name"
+      },
+      {
+         "step": 4,
+         "question": "Phone Number"
+      },
+      {
+         "step": 5,
+         "button": "Get A Free Quote"
+      }
+   ]
+}

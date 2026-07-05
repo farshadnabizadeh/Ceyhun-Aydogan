@@ -1,0 +1,269 @@
+{
+     "wp": {
+          "title": "Contact Us",
+          "text": "Hello, I would like to know about the services and prices offered for the gastric bypass."
+     },
+     "videos": {
+          "title": "Video Testimonials",
+          "text": "Hello, I would like to know about the services and prices offered for the bariatric surgeries.",
+          "button": "Request more videos"
+     },
+     "form": {
+          "title": "Book Your Operation Now",
+          "description": "Our doctor's assistant will contact you via WhatsApp as soon as possible",
+          "button": "Send Now",
+          "placeholder_phone": "Phone",
+          "placeholder_name": "Name",
+          "placeholder_mail": "Email (optional)",
+          "placeholder_mail_require": "Email",
+          "form_phone_validation": "Please fill a valid phone number.",
+          "wp_title": "Chat on WhatsApp"
+     },
+     "header": {
+          "title": "Complication Insurance | No hidden costs | FDA approved medical materials",
+          "links": {
+               "about": "About Us",
+               "beforeAfter": "Before & After",
+               "testimonials": "Testimonials",
+               "faq": "FAQ",
+               "contact": "Contact"
+          }
+     },
+     "hero": {
+          "title": "Gastric Bypass in Turkey",
+          "subtitle": "<b>Surgeon Ceyhun Aydoğan</b> <br> Gastric Sleeve, Gastric Bypass, Gastric Balloon",
+          "button": "Get A Free Consultation"
+     },
+     "about": {
+          "title": "About Us",
+          "description": "Op. Dr. Ceyhun Aydoğan is an experienced general surgeon specialized in bariatric and metabolic surgeries. <br> <br> He has been performing both surgical and non-surgical operations on his patients, providing successful results and surgeries with no complications with his experienced medical team.",
+          "icons": [
+               "<b>15+ Years <br>Experience</b>",
+               "<b>Over 12000 </b><br>happy and <br> healthy patients",
+               "<b>IFSO Member </b><br>Surgeon"
+          ]
+     },
+     "packages": {
+          "title": "All-Inclusive Package Details",
+          "allPackages": [
+               {
+                    "title": "5 Star Accommodation",
+                    "description": "The opportunity to stay in the most beautiful part of Istanbul in a <b>5-star hotel</b> affiliated to us."
+               },
+               {
+                    "title": "Airport Transfer",
+                    "description": "<b>During the process</b>, our transfer cars will be with you on the way to the hotel, clinic and hospital."
+               },
+               {
+                    "title": "Top Quality Hospital",
+                    "description": "You will <b> feel at home </b> in our hospital that is in compliance with<b>international standards.</b>"
+               },
+               {
+                    "title": "Expert Bariatric Team",
+                    "description": "You are safe with our expert <b>doctor Ceyhun Aydoğan</b>, who has made more than <b>12K+ international patients</b> looks perfect."
+               }
+          ],
+          "packageWp": {
+               "title": "Book now and start <br> a free WhatsApp consultation.",
+               "subtitle": "Change your appearance with bariatric surgery.",
+               "button": "Get A Free Consultation"
+          }
+     },
+     "price": {
+          "title": "Our Premium Treatments Package",
+          "allPrice": [
+               {
+                    "title": "Gastric Balloon",
+                    "subtitle": "Gastric Balloon Procedure in Turkey",
+                    "list": [
+                         "Gastric Balloon procedure",
+                         "Endoscopy",
+                         "5 star hotel accommodation for 4 nights including a companion",
+                         "Nurse aftercare at the hotel",
+                         "Broth service at the hotel"
+                    ],
+                    "prices": ["<b>€2200</b> <span>/for 6 months</span>", "<b>€3000</b> <span>/for 12 months</span>"],
+                    "infoTitle": "More Info",
+                    "moreInfo": [
+                         "Transportation services between airport, hotel and the hospital",
+                         "One year dietitian and post-op doctor follow up as an aftercare",
+                         "A medical translator that speaks your language"
+                    ],
+                    "button": "Book An Appointment",
+                    "wp": "Hello, I would like to know about the services and prices offered for the Gastric Balloon Surgery."
+               },
+               {
+                    "title": "Gastric Sleeve",
+                    "subtitle": "Gastric Sleeve Surgery in Turkey",
+                    "list": [
+                         "Complication Insurance",
+                         "Gastric Sleeve surgery",
+                         "All of the standard pre-operative assessments at the hospital",
+                         "Hospital stay for 2 nights",
+                         "Prescribed medications after the surgery",
+                         "5 star hotel accommodation for 5 nights including a companion",
+                         "Nurse aftercare at the hotel",
+                         "Broth service at the hotel"
+                    ],
+                    "prices": ["<b>€3800</b>"],
+                    "infoTitle": "More Info",
+                    "moreInfo": [
+                         "Transportation services between airport, hotel and the hospital",
+                         "One year dietitian and post-op doctor follow up as an aftercare",
+                         "A medical translator that speaks your language"
+                    ],
+                    "button": "Book An Appointment",
+                    "wp": "Hello, I would like to know about the services and prices offered for the Gastric Sleeve Surgery."
+               },
+               {
+                    "title": "Gastric Bypass",
+                    "subtitle": "Gastric Bypass Surgery in Turkey",
+                    "list": [
+                         "Complication Insurance",
+                         "Gastric Bypass surgery",
+                         "All of the standard pre-operative assessments at the hospital",
+                         "Hospital stay for 3 nights",
+                         "Prescribed medications after the surgery",
+                         "5 star hotel accommodation for 4 nights including a companion",
+                         "Nurse aftercare at the hotel",
+                         "Broth service at the hotel"
+                    ],
+                    "prices": ["<b>€4500</b>"],
+                    "infoTitle": "More Info",
+                    "moreInfo": [
+                         "Transportation services between airport, hotel and the hospital",
+                         "One year dietitian and post-op doctor follow up as an aftercare",
+                         "A medical translator that speaks your language"
+                    ],
+                    "button": "Book An Appointment",
+                    "wp": "Hello, I would like to know about the services and prices offered for the Full Gastric Bypass Surgery."
+               }
+          ]
+     },
+     "beforeAfter": {
+          "title": "Before & After Photos",
+          "button": "Request More Before After"
+     },
+     "reviews": {
+          "title": "Our Patient Testimonials",
+          "allReviews": [
+               {
+                    "title": "Dr Ceyhun Aydogan is great surgeon",
+                    "review": "Dr Ceyhun Aydogan is great surgeon. I had small incisions on my tummy and no pain post operation. The whole team from Arpanu Medical were great help,especially Dieticians Amy,Nora and Mohammad,who were supporting me before and after the surgery. They guided me week by week sending me diet plan and on mean time asking me how I was feeling.",
+                    "name": "Emilia Wiatr",
+                    "country": "gb"
+               },
+               {
+                    "title": "I was depressed and overweight",
+                    "review": "I was depressed and overweight. I’d tried diet and exercise for years with no success. I did my research, talked to people and decided to go for it. Best decision I have ever made. I’ve lost 25kg and kept it off. I’m happiest I’ve been and living my best life. Thank you Dr Ceyhun Aydoğan! 😊",
+                    "name": "Nick Conway",
+                    "country": "gb"
+               },
+               {
+                    "title": "Weightloss surgery experience",
+                    "review": "First of all i want to thank Dr. Ceyhun and his team for helping me to get through to healthier life and a new experiences. Also big thanks to dietitians Amy and Nora and post operation consultant Yasmine, they guiding me throuth all process. Thank you all so much. Definitly would recomend this team.",
+                    "country": "gb",
+                    "name": "Silvia"
+               }
+          ],
+          "button": "Read More on <b>Trustpilot</b>"
+     },
+     "why": {
+          "title": "Why Choose Us?",
+          "description": "Dr. Ceyhun Aydogan performs safe bariatric treatments with budget friendly options. Throughout the whole process,<br> we will be doing our best to make you feel at ease. Safety is our priority.",
+          "allReason": [
+               {
+                    "title": "Free Video consultation",
+                    "description": "After a free online consultation, we will determine your needs and <b>plan your operation for free.</b>"
+               },
+               {
+                    "title": "No Hidden Costs",
+                    "description": "We will not charge you <b>any additional fees.</b>"
+               },
+               {
+                    "title": "All Inclusive Packages",
+                    "description": "5 Star Accommodation, Transfer, Post Op Care at Hotel, Interpreter <b>All Process with you.</b>"
+               }
+          ],
+          "wp_title": "Get in touch with us"
+
+     },
+     "advantage": {
+          "title": "<b>Gastric Bypass </b> <br>Package Details",
+          "allDetails": [
+               "Physical examination with the surgeon",
+               "All of the standard pre-operative assessments in hospital <br> before operation",
+               "Hospital stay for 2 nights and hotel accommodation for 5 <br> nights in standard room",
+               "All the medications that is used during operation and <br> hospital stay",
+               "Daily nurse care at the hotel",
+               "Daily liquid diet products (broth and juice) prepared by <br> the chef at the hotel",
+               "Transportation between airport-hotel and hospital.",
+               " Post operation follow up service by a dietitian for a year",
+               "The medications that the surgeon will prescribe after the <br> operation",
+               "A medical assistant that speaks your language"
+          ],
+          "leftRow": {
+               "text": "To get a price <br> <a href='#last-form'><b>Click Here</b></a>"
+          },
+          "rightRow": {
+               "title": "Other Clinics",
+               "text": "Other Clinics <br> <b>€8000</b>"
+          }
+     },
+     "hospital": {
+          "title": "Our Hospital"
+     },
+     "facebook": {
+          "title": "Introducing Our Facebook Support Group!",
+          "description": "A supportive & trusted space to connect with others on the same weight loss journey. ",
+          "button": "Join Us Today!"
+     },
+     "faq": {
+          "title": "Frequently Asked Questions",
+          "allQuestions": [
+               {
+                    "question": "What is gastric bypass surgery?",
+                    "answer": "Gastric bypass is a type of weight-loss surgery that involves creating a small pouch from the stomach and connecting the newly created pouch directly to the small intestine. After gastric bypass, swallowed food will go into this small pouch of stomach and then directly into the small intestine, thereby bypassing most of your stomach and the first section of your small intestine. Gastric bypass aids weight loss by; restricting the amount of food that your stomach holds, limiting the amount of calories and nutrients your body absorbs and changing your gut hormones, which help you feel fuller longer."
+               },
+               {
+                    "question": "How will gastric bypass surgery help me lose weight?",
+                    "answer": "The smaller gastric pouch will enable patients to consume less food and feel more full. As food intake 'bypasses' most of the stomach and the small intestine, this will result in lesser calorie and nutrient absorption. Additionally, changes made in the gastrointestinal anatomy of overweight diabetic patients, will directly influence the glucose homeostasis, thus lowering their blood glucose levels."
+               },
+               {
+                    "question": "How much weight will I lose with gastric bypass?",
+                    "answer": "Most patients lose at least 75% of their excess weight after gastric bypass surgery. But some patients who are so strict about their diet and regular exercise lose about 90% of it."
+               },
+               {
+                    "question": "How long is the recovery time after gastric bypass?",
+                    "answer": "Because most gastric bypass surgeries are performed using a laparoscopic method, there are no serious wounds and just some small incisions in the abdominal area. So, you’ll be discharged from the hospital after 2 to 3 days and you can get back to your normal activities within a few weeks, mostly 4 to 6 weeks."
+               },
+               {
+                    "question": "What are the benefits of gastric bypass surgery?",
+                    "answer": "Patients who have BMI over 40 and cannot lose weight any other way can easily lose a lot of weight in a short time and keep in shape for the rest of their lives. Moreover, all the health issues associated with obesity will be resolved after this surgery, type 2 diabetes, high blood pressure, and sleep apnea syndrome, to name a few."
+               },
+               {
+                    "question": "How long does the surgery take?",
+                    "answer": "Gastric bypass is a more complicated procedure in comparison with gastric sleeve. That’s why it takes about half an hour more. So, the operation takes about 1.5 hours."
+               },
+               {
+                    "question": "Can the gastric bypass surgery be reversed?",
+                    "answer": "It is possible to reverse the surgery, but it is not advised. Reversing the surgery is considered another major procedure and you are at an increased risk for complications. Reversing the surgery also would increase your risk of regaining the weight you have lost."
+               }
+          ]
+     },
+     "lastForm": {
+          "form": {
+               "title": "Do you have other questions? ",
+               "button": "Send Now",
+               "placeholder_phone": "Phone",
+               "placeholder_name": "Name",
+               "placeholder_mail": "Email (optional)",
+               "placeholder_mail_require": "Email",
+               "form_phone_validation": "Please fill a valid phone number."
+          }
+     },
+     "footer": {
+          "motto": "Gastric Bypass is not a momentary change, it is the beginning of a new lifestyle.",
+          "phone": "+90 546 902 26 69"
+     }
+}

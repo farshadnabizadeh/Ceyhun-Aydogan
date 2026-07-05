@@ -1,0 +1,80 @@
+.beforeAfter {
+     display: flex;
+     background-color: #fff;
+     flex-direction: column;
+     padding-top: 50px;
+     padding-bottom: 22px;
+     overflow-x: hidden;
+}
+
+.beforeAfter h2 {
+     margin-bottom: 44px;
+     font-size: 30px;
+     line-height: 36px;
+     color: #2c3542;
+     text-align: center;
+}
+.imageContainer {
+     width: 332px !important;
+     height: 332px !important;
+     border-radius: 20px;
+}
+.imageContainer img {
+     border-radius: 20px;
+     width: 100% !important;
+     height: 100% !important;
+}
+.swiperContainer {
+     min-height: 368px;
+}
+.swiperContainer > div:nth-child(2) span {
+     background-color: var(--primary);
+}
+.beforeAfter .wp-link {
+     margin-top: 20px;
+     max-width: 340px;
+     margin: 0 auto;
+     padding-left: 40px;
+     padding-right: 40px;
+}
+@media screen and (min-width: 600px) {
+     .beforeAfter h2 {
+          font-size: 36px;
+          line-height: 40px;
+     }
+     .imageContainer img {
+          width: 456px;
+          height: 456px;
+     }
+}
+@media screen and (min-width: 768px) {
+     .imageContainer {
+          width: 456px !important;
+          height: 456px !important;
+     }
+     .swiperContainer {
+          min-height: 488px;
+     }
+     .mySwiper1 {
+          min-height: 500px;
+     }
+}
+
+@media screen and (max-width: 991px) {
+     .baCardsContainer {
+          max-width: 1280px;
+          margin: 0 auto;
+          width: 95%;
+     }
+}
+@media screen and (max-width: 450px) {
+     .imageContainer {
+          width: 100% !important;
+          display: flex !important;
+          align-items: center;
+          justify-content: center;
+     }
+     .imageContainer img {
+          width: 350px !important;
+     }
+}

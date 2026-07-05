@@ -1,0 +1,170 @@
+:root {
+     --clr-dark: #2c3542;
+     --clr-primary: #66d8ff;
+     --clr-secondary: #1d96bf;
+     --primary: #1d96bf;
+     --clr-light-blue: #effafd;
+     --card-gradient: linear-gradient(#66d8ff 0%, #effafd 75.86%, #effafd 100%);
+     --card-default: #effafd;
+     --clr-btn: #2c3542;
+}
+
+.hidden {
+     display: none !important;
+}
+
+* {
+     margin: 0;
+     padding: 0;
+}
+
+html {
+     scroll-behavior: smooth;
+}
+
+button {
+     all: unset;
+     cursor: pointer;
+}
+
+a {
+     text-decoration: none;
+}
+
+img[src="https://www.facebook.com/tr?id=1325016741540357&ev=PageView&noscript=1"] {
+     display: none;
+}
+
+.iti--separate-dial-code .iti__selected-flag {
+     background-color: transparent !important;
+}
+
+#contactForm input {
+     width: 300px;
+     height: 45px;
+     padding: 12px;
+     box-sizing: border-box;
+     border: 0.5px #2c3542 solid;
+     border-radius: 10px;
+}
+
+#contactForm input::placeholder {
+     color: #2c354287;
+     text-transform: capitalize;
+     font-size: 16px;
+}
+
+#contactForm button[type='submit'] {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 18px !important;
+     font-weight: 700;
+     min-height: 50px;
+     border-radius: 50px;
+     background-image: linear-gradient(135deg, #06ff00, #29c60a);
+     color: #003c14 !important;
+     outline: none;
+     cursor: pointer;
+     border: none;
+     color: #fff;
+     width: 300px;
+     margin-top: 24px;
+     transition: all 0.3s ease-in-out;
+}
+
+#contactForm button[type='submit']:hover {
+     scale: 0.98;
+}
+
+#whatsapp-fab {
+     position: fixed;
+     left: 20px;
+     bottom: 20px;
+     z-index: 100;
+     transition: filter 0.4s;
+     display: flex;
+     align-items: center;
+     padding: 5px 10px;
+     border-radius: 5px;
+     color: #fff;
+     background-color: rgba(54, 218, 78, 0.92);
+     cursor: pointer;
+     font-size: 16px;
+     font-weight: 700;
+     text-decoration: none;
+     z-index: 99999;
+}
+
+#whatsapp-fab-mobile {
+     position: fixed;
+     left: 0px;
+     bottom: 0px;
+     width: 100%;
+     height: 50px;
+     z-index: 100;
+     transition: filter 0.4s;
+     display: flex;
+     align-items: center;
+     padding: 5px 10px;
+     color: #fff;
+     background: linear-gradient(to right,
+     rgb(88, 227, 58),
+               /* Left color */
+               rgb(66, 202, 35)
+               /* Right color */
+          );
+     cursor: pointer;
+     font-size: 16px;
+     font-weight: 700;
+     text-decoration: none;
+     z-index: 99999;
+     color: #fff;
+}
+
+.mx-5 {
+     margin-left: 10px;
+     font-size: 20px;
+}
+
+.imageTransform {
+     margin: 0 10px;
+}
+
+.grecaptcha-badge{
+     bottom: 0px !important;
+}
+
+.mobileContainer {
+     width: 100%;
+     display: flex;
+     justify-content: center;
+}
+
+#whatsapp-fab:hover {
+     filter: brightness(110%);
+}
+
+#whatsapp-fab span {
+     transition: all 0.3s ease-in;
+     white-space: nowrap;
+}
+
+span.notVisible {
+     max-width: 0;
+     height: 0;
+     overflow: hidden;
+}
+
+#whatsapp-fab span.visible {
+     max-width: 20rem;
+     height: max-content;
+     margin-left: 10px;
+     overflow: visible;
+}
+
+@media screen and (max-width:380px) {
+     html[lang='de'] body {
+          overflow-x: hidden;
+     }
+}

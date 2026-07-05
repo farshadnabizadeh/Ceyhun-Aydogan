@@ -1,0 +1,247 @@
+.advantage {
+   background-color: #ffffff;
+   position: relative;
+   padding: 70px 0;
+}
+.advantage-inner {
+   display: flex;
+   flex-direction: column;
+   gap: 45px;
+   max-width: 1280px;
+   margin: 0 auto;
+   width: 98%;
+}
+.advantage-inner > h2 {
+   font-weight: 400;
+   font-family: 'Open Sans';
+   font-size: 32px;
+   color: rgb(10, 30, 67);
+}
+.advantage-inner > h2 b {
+   position: relative;
+}
+
+.advantage .content-container {
+   display: flex;
+   justify-content: space-between;
+   padding-left: 20px;
+}
+.advantage .content-container ul li {
+   list-style: disc;
+   font-family: 'Open Sans';
+   font-weight: 400;
+   font-style: normal;
+   font-size: 18px;
+   color: rgb(33, 59, 104);
+   line-height: 29px;
+   position: relative;
+   list-style: none;
+   padding-left: 12px;
+}
+.advantage .content-container ul li::before {
+   left: -12px;
+   top: 50%;
+   transform: translateY(-50%);
+   width: 10px;
+   height: 10px;
+   position: absolute;
+   content: '';
+   background-image: url('/images/list.svg');
+   background-repeat: no-repeat;
+   background-size: contain;
+}
+
+.advantage .content-container .wpLink {
+   width: 418px;
+   height: 42px;
+   background: rgba(10, 30, 67, 1);
+   border-radius: 37px;
+   color: #fff;
+   font-size: 14px;
+   font-weight: bold;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   margin-top: 25px;
+   margin-left: -25px;
+}
+.right-content {
+   display: flex;
+   align-items: flex-end;
+   justify-content: space-between;
+   width: 536px;
+   height: 556px;
+   position: relative;
+   top: -95px;
+}
+.advantage .left {
+   display: grid;
+   grid-template-rows: 89px 141px;
+   width: 253px;
+   margin-bottom: 57px;
+}
+.advantage .left h3 {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background-color: rgba(33, 35, 71, 1);
+   border-top-right-radius: 25px;
+   border-top-left-radius: 25px;
+}
+.advantage .left p,
+.advantage .right p {
+   background: rgba(255, 255, 255, 1);
+   border-style: solid;
+   border-width: 1px;
+   border-color: #ccc;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+   font-weight: 400;
+   font-family: 'Open Sans';
+   font-size: 18px;
+   color: rgb(52, 52, 52) !important;
+}
+.advantage .left p a,
+.advantage .right p a {
+   color: black;
+   font-weight: 900;
+   text-decoration: underline;
+}
+.advantage .right {
+   display: grid;
+   grid-template-rows: 89px 382px;
+   width: 253px;
+   margin-bottom: 57px;
+}
+.advantage .right h3 {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background-color: rgba(232, 231, 231, 1);
+   border-top-right-radius: 25px;
+   border-top-left-radius: 25px;
+   font-weight: 700;
+   font-family: 'Open Sans';
+   font-size: 20px;
+   color: rgb(52, 52, 52);
+   font-style: normal;
+}
+
+.advantage .bar {
+   position: absolute;
+   bottom: 0;
+   left: 0;
+   height: 57px;
+   display: block;
+   background: #2c3542;
+   border-bottom-left-radius: 25px;
+   border-bottom-right-radius: 25px;
+   width: 100%;
+   display: flex;
+   justify-content: space-around;
+}
+
+.advantage .bar div {
+   font-size: 32px;
+   width: 48px;
+   font-family: 'Popins', sans-serif;
+   height: 48px;
+   border: 1px solid #bebebe;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   position: relative;
+   background-color: #fff;
+   border-radius: 50%;
+   top: -20px;
+}
+
+@media screen and (max-width: 1050px) {
+   .advantage .right,
+   .advantage .left {
+      width: 215px;
+   }
+   .advantage .right p,
+   .advantage .left p {
+      text-align: center;
+   }
+   .advantage .right-content {
+      width: 441px;
+   }
+}
+@media screen and (max-width: 992px) {
+   .advantage-inner {
+      gap: 5px;
+   }
+   .advantage {
+      padding: 34px 0;
+   }
+   .advantage .content-container {
+      padding-left: 0;
+   }
+   .right-content {
+      top: 0;
+   }
+   .advantage-inner > h2 br {
+      display: none;
+   }
+   .advantage .advantage-inner h2 {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+   }
+   .advantage .advantage-inner h2 b::after {
+      display: none;
+   }
+   .advantage .content-container {
+      flex-direction: column-reverse;
+      gap: 30px;
+      align-items: center;
+   }
+   .advantage .right,
+   .advantage .left {
+      width: 215px;
+   }
+   .advantage .right p,
+   .advantage .left p {
+      text-align: center;
+   }
+   .advantage .right-content {
+      width: 441px;
+   }
+}
+
+@media screen and (max-width: 600px) {
+   .advantage .right-content {
+      width: 355px;
+   }
+   .advantage .content-container ul {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+   }
+   .advantage .content-container ul li {
+      font-size: 16px;
+      line-height: 1.2;
+   }
+   .advantage .right h3,
+   .advantage .left h3 {
+      font-size: 17px;
+   }
+   .advantage .right p,
+   .advantage .left p {
+      font-size: 14px;
+   }
+   .advantage .content-container ul {
+      max-width: 300px;
+      width: 98%;
+   }
+   .advantage .wpLink {
+      margin-left: 0 !important;
+      width: 100% !important;
+      text-align: center;
+   }
+}

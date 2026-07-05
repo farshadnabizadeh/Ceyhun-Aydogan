@@ -1,0 +1,28 @@
+.wp-link.custom-link{
+    background: linear-gradient(#e8a21e,#dd6a08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px !important;
+    font-weight: 700;
+    min-height: 55px;
+    border-radius: 50px;
+    background-image: linear-gradient(135deg,#06FF00,#29C60A);
+    color: #003C14 !important;
+    box-shadow: 0 20px 30px -6px #ccc !important;
+    outline: none;
+    cursor: pointer;
+    border: none;
+}
+.wp-link.custom-link:hover {
+    transform: translateY(3px);
+    box-shadow: none;
+}
+
+@media screen and (max-width:353px) {
+    .wp-link.custom-link{
+        width: 96% !important;
+        min-width: auto !important;
+        margin: 0 auto !important;
+    }
+}

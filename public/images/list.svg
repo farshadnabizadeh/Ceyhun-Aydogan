@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="12.728" height="12.728" viewBox="0 0 12.728 12.728">
+  <defs>
+    <radialGradient id="radial-gradient" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#66d8ff"/>
+      <stop offset="0.478" stop-color="#3499be"/>
+      <stop offset="1" stop-color="#1e708d"/>
+    </radialGradient>
+  </defs>
+  <rect id="Rectangle_68" data-name="Rectangle 68" width="9" height="9" transform="translate(0 6.364) rotate(-45)" fill="url(#radial-gradient)"/>
+</svg>

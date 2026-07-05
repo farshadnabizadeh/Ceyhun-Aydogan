@@ -1,0 +1,193 @@
+.why {
+     background-color: #effafd;
+     position: relative;
+}
+.why-inner {
+     padding: 20px 0;
+     display: flex;
+     flex-direction: column;
+     max-width: 1280px;
+     margin: 0 auto;
+     width: 95%;
+}
+.why-form-wrapper {
+     display: flex;
+     flex-direction: column;
+     position: relative;
+     align-items: center;
+     margin-top: 20px;
+}
+.why-inner a {
+     margin-top: 24px;
+}
+.why-form-wrapper,
+.form-wrapper {
+     box-shadow: 2px 3px 7px #ededed;
+     z-index: 99;
+     max-width: 355px;
+     min-height: 315px;
+     background-color: #fff;
+     padding: 20px;
+     margin: 0 auto;
+     border-radius: 10px;
+     padding-top: 26px;
+}
+.why-form-wrapper .form-container {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     text-align: center;
+}
+.why-form-wrapper .form-container h2 {
+     font-size: 24px;
+     line-height: 30px;
+     color: #2c3542;
+     font-weight: bold;
+}
+.why-form-wrapper .form-container p {
+     font-size: 16px;
+     line-height: 20px;
+     text-align: center;
+     color: #2c3542;
+     margin-top: 8px;
+}
+.why-form-wrapper #contactForm {
+     display: flex;
+     align-items: center;
+     gap: 10px;
+     flex-direction: column;
+     margin-top: 22px;
+}
+
+.why-content {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     padding-top: 20px;
+     max-width: 500px;
+     margin: 0 auto;
+}
+.why-content article {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     text-align: center;
+     font-size: 16px;
+     line-height: 22px;
+}
+.why-content article h2 {
+     font-size: 34px;
+     line-height: 51px;
+     font-weight: bold;
+}
+html[lang="de"] .why-content article h2{
+     font-size: 30px;
+     line-height: 45px;
+
+}
+.why-content ul {
+     margin-top: 32px;
+     list-style: none;
+     display: flex;
+     align-items: center;
+     flex-direction: column;
+}
+.why-content ul li {
+     display: flex;
+     align-items: center;
+     flex-direction: column;
+     padding-bottom: 24px;
+     padding-top: 12px;
+     border-bottom: 1px solid #1faed52b;
+}
+.why-content ul li .why-text {
+     display: flex;
+     align-items: center;
+     flex-direction: column;
+     text-align: center;
+     gap: 12px;
+}
+.why-content ul li .why-text h3 {
+     font-size: 20px;
+     line-height: 30px;
+     color: var(--clr-primary);
+}
+.why-content ul li .why-text p {
+     font-size: 16px;
+     line-height: 22px;
+     color: #2c3542;
+}
+.why-inner .wp-link {
+     display: none;
+}
+.why-inner form .wp-link,
+.why-inner #contactForm button[type='submit'] {
+     display: flex;
+     width: 100%;
+     border-radius: 12px !important;
+}
+.why-inner #contactForm button[type='submit'] {
+     background: #00007f !important;
+     color: white !important;
+}
+.why-inner form .wp-link {
+     margin-top: 0;
+}
+@media screen and (max-width: 768px) {
+     .why-form-wrapper {
+          display: none;
+     }
+     .why-inner .wp-link {
+          display: flex;
+     }
+}
+@media screen and (min-width: 992px) {
+     .why-inner {
+          flex-direction: row-reverse;
+          justify-content: space-between;
+          z-index: 123;
+          position: relative;
+     }
+     .why-form-wrapper,
+     .form-wrapper {
+          height: max-content;
+     }
+     .why-content,
+     .why-form-wrapper {
+          margin: 0;
+     }
+     .why-content article {
+          align-items: flex-start;
+          text-align: left;
+     }
+     .why-titles {
+          align-items: flex-start;
+          text-align: left;
+     }
+     .why-content ul {
+          align-items: flex-start;
+     }
+     .why-content ul li {
+          gap: 12px;
+          flex-direction: row;
+          align-items: flex-start;
+     }
+
+     .why-content ul li .why-text {
+          text-align: left;
+          gap: 0;
+          align-items: flex-start;
+     }
+}
+@media screen and (min-width: 1200px) {
+     .why-form-wrapper,
+     .form-wrapper {
+          max-width: 497px;
+     }
+     #contactForm input {
+          width: 390px;
+     }
+     .why-form-wrapper .form-container p {
+          padding: 0 35px;
+     }
+}

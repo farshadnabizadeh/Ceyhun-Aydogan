@@ -1,0 +1,245 @@
+.hero {
+     position: relative;
+     min-height: calc(100vh - 335px);
+     background-image: url('../../../public/images/hero-bg-m.webp');
+     background-repeat: no-repeat;
+     width: 100%;
+     background-size: cover;
+     background-position: top right;
+     align-items: flex-end;
+     background-position-x: 75%;
+     display: flex;
+     position: relative;
+}
+.hero::before {
+     background: linear-gradient(0deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0.7) 35%, rgb(255 255 255 / 0%) 100%);
+     left: 0;
+     top: 0;
+     content: '';
+     position: absolute;
+     width: 100%;
+     height: 100%;
+}
+.hero-inner {
+     max-width: 1280px;
+     width: 95%;
+     margin: 0 auto;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     height: 100%;
+     position: relative;
+     top: -100px;
+}
+.hero-inner .hero-content {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-direction: column;
+     text-align: center;
+     z-index: 99;
+}
+.hero-inner .hero-content h1 {
+     font-size: 32px;
+     line-height: 1;
+     color: var(--clr-dark);
+     padding: 0 24px;
+}
+.hero-inner .hero-content .hero-subtitle > b {
+     color: black;
+}
+.hero-inner .hero-content .hero-subtitle {
+     font-size: 16.5px;
+     margin: 12px 0;
+     font-weight: 900;
+     color: var(--clr-secondary);
+}
+.hero-inner .hero-content p:not(.hero-inner article .hero-subtitle) {
+     font-size: 14px;
+     color: var(--clr-dark);
+     padding: 12px;
+     box-sizing: border-box;
+     background: #ededed9c;
+     box-shadow: 1px 2px 5px #edededf9;
+     border-radius: 20px;
+     display: none;
+}
+.hero-inner .hero-content a {
+     max-width: 350px;
+     min-width: 300px;
+     margin: 0 auto;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 16px;
+     color: #ffffff;
+     background-color: #247dff;
+     padding: 6px 0;
+     max-height: 50px;
+     box-sizing: border-box;
+     border-radius: 40px;
+     margin: 4px 0 0 0;
+     font-weight: 600;
+     box-shadow: 2px 3px 1px var(--clr-dark);
+     transition: all 0.7s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+html[lang="de"] .hero-inner .hero-content a{
+     width: max-content;
+     text-align: center;
+     height: auto;
+     max-height: max-content;
+}
+.hero-inner .hero-content a:hover {
+     box-shadow: 1px 1px 1px var(--clr-dark);
+}
+.hero-form {
+     padding: 30px 14px;
+     box-sizing: border-box;
+     border-radius: 12px;
+     border: 2px solid var(--clr-secondary);
+     max-width: 90%;
+     margin: 0 auto;
+}
+.hero-form form {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     gap: 12px;
+     margin-top: 36px;
+     text-align: center;
+}
+.hero-form #free-consultation h2 {
+     font-size: 24px;
+     line-height: 30px;
+     color: #2c3542;
+     font-weight: bold;
+     text-align: center;
+}
+.hero-form #free-consultation p {
+     font-size: 16px;
+     line-height: 20px;
+     text-align: center;
+     color: #2c3542;
+     margin-top: 8px;
+}
+.hero-inner .hero-content .hero-subtitle {
+     display: none;
+}
+.hero-inner .hero-content a {
+     display: none;
+}
+@media screen and (max-width: 768px) {
+     .hero-content{
+          display: none !important;
+     }
+     .hero-inner .hero-content h1{
+          display: none;
+     }
+     .hero-form #free-consultation h2 {
+          font-size: 22px;
+     }
+     .hero-inner {
+          margin-top: 100px;
+          padding-bottom: 40px;
+          top: 0;
+          gap: 50px;
+     }
+     .hero-inner .hero-content h1 {
+          padding: 0;
+          font-size: 26px;
+     }
+     .hero-form {
+          min-width: 353px;
+          background-color: #ffffff6b;
+          border: none !important;
+     }
+     .hero::before {
+          background: linear-gradient(0deg, rgba(136, 135, 135, 0.3) 0%, rgba(255, 255, 255, 0.7) 35%, rgb(255 255 255 / 0%) 100%);
+     }
+     .hero-form #contactForm button[type='submit'] {
+          background: #00007f;
+          color: white !important;
+          border-radius: 16px;
+          margin-top: 10px;
+     }
+     .hero-inner #contactForm a {
+          width: 100%;
+          border-radius: 16px;
+          max-width: 300px;
+          max-height: 50px;
+          min-height: 50px;
+     }
+}
+@media screen and (min-width: 768px) {
+     .hero-inner .hero-content .hero-subtitle {
+          display: block;
+     }
+     .hero-form {
+          display: none;
+     }
+     .hero-inner .hero-content a {
+          margin-top: 24px;
+          display: flex;
+     }
+     .hero-inner .hero-content p:not(.hero-inner article .hero-subtitle) {
+          display: block;
+     }
+     .hero-inner .hero-content h1 {
+          font-size: 48px;
+          line-height: 60px;
+          padding: 0;
+     }
+     .hero-inner .hero-content .hero-subtitle {
+          font-size: 26px;
+          font-weight: 400;
+     }
+     .hero-inner .hero-content p:not(.hero-inner article .hero-subtitle) {
+          font-size: 18px;
+     }
+}
+@media screen and (min-width: 992px) {
+     .hero {
+          min-height: calc(100vh - 165px);
+          align-items: center;
+     }
+     .hero::before {
+          display: none;
+     }
+     .hero-inner {
+          align-items: flex-start;
+          top: 0;
+     }
+     .hero-inner .hero-content {
+          text-align: left;
+          align-items: flex-start;
+     }
+     .hero-inner .hero-content p:not(.hero-inner article .hero-subtitle) {
+          background-color: transparent;
+          box-shadow: none;
+          padding: 0;
+     }
+     .hero-inner .hero-content h1 {
+          font-size: 48px;
+          line-height: 60px;
+     }
+     .hero-inner .hero-content .hero-subtitle {
+          font-size: 26px;
+          font-weight: 400;
+          margin-top: 0;
+     }
+     .hero-inner .hero-content p:not(.hero-inner article .hero-subtitle) {
+          font-size: 18px;
+          max-width: 550px;
+     }
+     .hero-inner .hero-content a {
+          width: 350px;
+          height: 42px;
+     }
+}
+@media screen and (max-height: 600px) {
+     .hero-inner {
+          top: 0;
+          margin-bottom: 20px;
+     }
+}

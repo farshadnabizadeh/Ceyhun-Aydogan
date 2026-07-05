@@ -1,0 +1,34 @@
+.logos {
+   background: #fff;
+   overflow-x: hidden;
+}
+.logos-inner {
+   padding: 12px 0;
+   max-width: 1280px;
+   margin: 0 auto;
+}
+.logos-inner div{
+   margin: 0 12px;
+   justify-content: space-between;
+}
+.logos-inner .img-1 {
+   width: clamp(160px, 28vw, 280px);
+   height: auto;
+}
+
+.logos-inner .img-2 {
+   width: clamp(100px, 15vw, 150px);
+   height: auto;
+}
+.logos-inner .img-3 {
+   width: clamp(140px, 23vw, 232px);
+   height: auto;
+}
+.logos-inner .img-4 {
+   width: clamp(140px, 20vw, 200px);
+   height: auto;
+}
+.logos-inner .img-5 {
+   width: clamp(140px, 20vw, 200px);
+   height: auto;
+}

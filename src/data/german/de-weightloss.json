@@ -1,0 +1,268 @@
+{
+     "wp": {
+          "title": "Kontaktieren Sie uns",
+          "text": "Hallo, ich möchte mich über die angebotenen Leistungen und Preise für die bariatrischen Operationen informieren."
+     },
+     "videos": {
+          "title": "Video-Testimonials",
+          "text": "Hallo, ich möchte mich über die angebotenen Leistungen und Preise für die bariatrischen Operationen informieren. ",
+          "button": "Fordern Sie mehr Videos an"
+     },
+     "form": {
+          "title": "Buchen Sie jetzt Ihre Operation",
+          "description": "Der Assistent unseres Arztes wird sich so schnell wie möglich über WhatsApp mit Ihnen in Verbindung setzen",
+          "button": "Jetzt senden",
+          "placeholder_phone": "Telefon",
+          "placeholder_name": "Name",
+          "placeholder_mail": "Email (optional)",
+          "placeholder_mail_require": "Email",
+          "form_phone_validation": "Please fill a valid phone number.",
+          "wp_title": "auf whatsapp chatten"
+     },
+     "header": {
+          "title": "KOMPLIKATIONSVERSICHERUNG | KEINE VERSTECKTEN KOSTEN | FDA-ZUGELASSENE MEDIZINISCHE MATERIALIEN",
+          "links": {
+               "about": "Über Uns",
+               "beforeAfter": "Vorher & Nachher",
+               "testimonials": "Erfahrungsberichte",
+               "faq": "FAQ",
+               "contact": "Kontakt"
+          }
+     },
+     "hero": {
+          "title": "Schlauchmagen in der Türkei",
+          "subtitle": "<b>Chirurg Ceyhun Aydoğan</b> <br> Schlauchmagen, Magenbypass, Magenballon",
+          "button": "Holen Sie sich eine kostenlose Beratung"
+     },
+     "about": {
+          "title": "Über uns",
+          "description": "Op. Dr. Ceyhun Aydogan ist ein erfahrener Allgemeinchirurg, spezialisiert auf bariatrische und metabolische Chirurgie. <br><br>Er führt sowohl chirurgische als auch nicht-chirurgische Eingriffe bei seinen Patienten durch und erzielt mit seinem erfahrenen medizinischen Team erfolgreiche Ergebnisse und Operationen ohne Komplikationen.",
+          "icons": [
+               "<b>15+ Jahre <br>Erfahrung</b>",
+               "<b>Über 12000  </b><br>zufriedene & <br> gesunde Patienten",
+               "<b>IFSO-Mitglied  </b><br>Chirurg"
+          ]
+     },
+     "packages": {
+          "title": "All-Inclusive-Pakete",
+          "allPackages": [
+               {
+                    "title": "5 Star Accomadation",
+                    "description": "The opportunity to stay in the most beautiful part of Istanbul in a <b>5-star hotel</b> affiliated to us."
+               },
+               {
+                    "title": "Airport Transfer",
+                    "description": "<b>During the process</b>, our transfer cars will be with you on the way to the hotel, clinic and hospital."
+               },
+               {
+                    "title": "Top Quality Hospital",
+                    "description": "You will <b> feel at home </b> in our hospital in accordance with <b>international standards.</b>"
+               },
+               {
+                    "title": "Expert Bariatric Team",
+                    "description": "You are safe with our expert <b>doctor Ceyhun Aydoğan</b>, who has made more than <b>12K+ international patients</b> look perfect."
+               }
+          ],
+          "packageWp": {
+               "title": "Book now and start <br> a free WhatsApp consultation.",
+               "subtitle": "Change your appearance with bariatric surgery.",
+               "button": "Holen Sie sich eine kostenlose Beratung"
+          }
+     },
+     "price": {
+          "title": "Our Premium Treatments Package",
+          "allPrice": [
+               {
+                    "title": "Gastric Balloon",
+                    "subtitle": "Gastric Balloon Procedure in Turkey",
+                    "list": [
+                         "Gastric Balloon procedure",
+                         "Endoscopy",
+                         "5 star hotel accommodation for 4 nights including a companion",
+                         "Nurse aftercare at the hotel",
+                         "Broth service at the hotel"
+                    ],
+                    "prices": ["<b>€2200</b> <span>/for 6 months</span>", "<b>€3000</b> <span>/for 12 months</span>"],
+                    "infoTitle": "More Info",
+                    "moreInfo": [
+                         "Transportation services between airport, hotel and the hospital",
+                         "One year dietitian and post-op doctor follow up as an aftercare",
+                         "A medical translator that speaks your language"
+                    ],
+                    "button": "Book An Appointment",
+                    "wp": "Hello, I would like to know about the services and prices offered for the Gastric Balloon Surgery."
+               },
+               {
+                    "title": "Gastric Sleeve",
+                    "subtitle": "Gastric Sleeve Surgery in Turkey",
+                    "list": [
+                         "Complication Insurance",
+                         "Gastric Sleeve surgery",
+                         "All of the standard pre-operative assessments at the hospital",
+                         "Hospital stay for 2 nights",
+                         "Prescribed medications after the surgery",
+                         "5 star hotel accommodation for 5 nights including a companion",
+                         "Nurse aftercare at the hotel",
+                         "Broth service at the hotel"
+                    ],
+                    "prices": ["<b>€3800</b>"],
+                    "infoTitle": "More Info",
+                    "moreInfo": [
+                         "Transportation services between airport, hotel and the hospital",
+                         "One year dietitian and post-op doctor follow up as an aftercare",
+                         "A medical translator that speaks your language"
+                    ],
+                    "button": "Book An Appointment",
+                    "wp": "Hello, I would like to know about the services and prices offered for the Gastric Sleeve Surgery."
+               },
+               {
+                    "title": "Gastric Bypass",
+                    "subtitle": "Gastric Bypass Surgery in Turkey",
+                    "list": [
+                         "Complication Insurance",
+                         "Gastric Bypass surgery",
+                         "All of the standard pre-operative assessments at the hospital",
+                         "Hospital stay for 3 nights",
+                         "Prescribed medications after the surgery",
+                         "5 star hotel accommodation for 4 nights including a companion",
+                         "Nurse aftercare at the hotel",
+                         "Broth service at the hotel"
+                    ],
+                    "prices": ["<b>€4500</b>"],
+                    "infoTitle": "More Info",
+                    "moreInfo": [
+                         "Transportation services between airport, hotel and the hospital",
+                         "One year dietitian and post-op doctor follow up as an aftercare",
+                         "A medical translator that speaks your language"
+                    ],
+                    "button": "Book An Appointment",
+                    "wp": "Hello, I would like to know about the services and prices offered for the Full Gastric Bypass Surgery."
+               }
+          ]
+     },
+     "beforeAfter": {
+          "title": "Vorher & Nachher Fotos",
+          "button": "Fordern Sie mehr Fotos an"
+     },
+     "reviews": {
+          "title": "Unsere Patientenbewertungen",
+          "allReviews": [
+               {
+                    "title": "Ich hatte zuerst Bedenken in ein…",
+                    "review": "Ich hatte zuerst Bedenken in ein fremdes Land zu fahren und mich dort operieren zu lassen. Aber der Wunsch nach Veränderung war größer, als die anfängliche Angst. Ich habe meine Entscheidung nicht bereut. Von der Abholung am Flughafen, über die Operation und den Rücktransport ist alles zuverlässig und professionell abgelaufen. Nicht nur Dr. Aydoğan, sondern auch das gesamte Team sind sehr freundlich und vermittelten mir das Gefühl gut aufgehoben zu sein. Ein besonders großes Lob an Alexej (der Erstkontakt) für die gute Organisation, an Nisa (die Dolmetscherin), das Pflegepersonal für die Geduld und gute Fürsorge und natürlich an Nora und Amy (die Ernährungsberaterinen) für die gute diätische Begleitung mit Schritt- für Schritt-Anleitungen und interessanten Rezepten und die liebe Bahar (postoperative Beraterin) die zu jeder Tageszeit Hilfestellung leistet und keine Frage unbeantwortet lässt. Vielen, vielen Dank. Dieses Team / diese Klinik kann ich ruhigen Gewissens weiter empfehlen!!!",
+                    "name": "Alicia Laubach",
+                    "country": "de"
+               },
+               {
+                    "title": "magen op",
+                    "review": "Ich war vor der OP sehr aufgeregt, aber das Team hat wirklich alles getan, um mich zu beruhigen. Das Team hat mich nicht eine Sekunde allein gelassen und sich um alles gekümmert, sogar um das Hotel und den Transport. Die OP verlief gut, und der Arzt und die Krankenschwestern haben fantastische Arbeit geleistet. Während des kurzen Krankenhausaufenthalts hatte ich eine Übersetzerin, die dafür sorgte, dass ich alles verstand und alle Infos bekam, die ich brauchte (Danke Nisa !). Nach der OP stand mir eine Gruppe von Ernährungsberaterinnen, Amy, Nora und Bahar, jederzeit zur Verfügung, um mir durch die Diätphasen zu helfen. Sie haben mich unterstützt und ermutigt. Sie waren immer hilfsbereit, wenn ich Fragen hatte. Ich würde Dr. Aydogan und sein Team jedem empfehlen, der sich einer bariatrischen OP unterziehen möchte. Danke, dass Ihr mir ein neues Leben geschenkt habt:)",
+                    "name": "Joey",
+                    "country": "de"
+               },
+               {
+                    "title": "Ich bin soo glücklich, und sage einfach danke für alles.",
+                    "review": "Ich hatte vor kurzem die Gelegenheit, mich einer Adipositasoperation zu unterziehen, und meine Erfahrung war äußerst positiv. Die Entscheidung für diesen Schritt wurde durch meine anhaltenden gesundheitlichen Probleme aufgrund von schwerem Übergewicht (Adipositas) getrieben. Die Klinik und das medizinische Team zeichneten sich durch herausragende Fachkompetenz und professionelle Betreuung aus. Sie führten eine gründliche Untersuchung durch, um die für mich geeignete Operation zu ermitteln, und klärten mich umfassend über den gesamten Prozess auf. Die gewählte Adipositasoperation, in meinem Fall eine Schlauchmagenoperation (Magenverkleinerung), verlief reibungslos und ohne Komplikationen. Der operative Eingriff wurde von einem hochqualifizierten Chirurgen durchgeführt, der sein Handwerk meisterhaft beherrscht.",
+                    "country": "de",
+                    "name": "Manfred Pieper"
+               }
+          ],
+          "button": "Mehr lesen auf <b>Trustpilot</b>"
+     },
+     "why": {
+          "title": "Warum sollten Sie uns wählen?",
+          "description": "Dr. Ceyhun Aydogan führt sichere bariatrische Behandlungen mit preisgünstigen Optionen durch.<br> Während des gesamten Prozesses werden wir unser Bestes tun, um Ihnen ein Gefühl der Sicherheit zu geben. Sicherheit hat für uns oberste Priorität.",
+          "allReason": [
+               {
+                    "title": "Kostenlose Videoberatung",
+                    "description": "Nach einer kostenlosen Online-Beratung werden wir Ihre Bedürfnisse ermitteln und Ihre Operation kostenlos planen."
+               },
+               {
+                    "title": "Keine Versteckten Kosten",
+                    "description": "Wir werden Ihnen keine zusätzlichen Gebühren berechnen."
+               },
+               {
+                    "title": "All-Inclusive-Pakete",
+                    "description": "5-Sterne-Unterkunft, Transfers, Nachsorge im Hotel, Professioneller Dolmetscher (m/w/d)"
+               }
+          ],
+          "wp_title": "Nehmen Sie Kontakt mit uns auf!"
+     },
+     "advantage": {
+          "title": "<b>Gastric Sleeve and Bypass </b> <br>Package Details",
+          "allDetails": [
+               "Physical examination with the surgeon",
+               "All of the standard pre-operative assessments in hospital <br> before operation",
+               "Hospital stay for 2 nights and hotel accommodation for 5 <br> nights in standard room",
+               "All the medications that is used during operation and <br> hospital stay",
+               "Daily nurse care at the hotel",
+               "Daily liquid diet products (broth and juice) prepared by <br> the chef at the hotel",
+               "Transportation between airport-hotel and hospital.",
+               " Post operation follow up service by a dietitian for a year",
+               "The medications that the surgeon will prescribe after the <br> operation",
+               "A medical assistant that speaks your language"
+          ],
+          "leftRow": {
+               "text": "To get a price <br> <a href='#last-form'><b>Click Here</b></a>"
+          },
+          "rightRow": {
+               "title": "Other Clinics",
+               "text": "Other Clinics <br> <b>€8000</b>"
+          }
+     },
+     "facebook": {
+          "title": "Wir stellen unsere Facebook-Supportgruppe vor!",
+          "description": "Ein unterstützender & vertrauenswürdiger Raum, um sich mit anderen auf der gleichen Gewichtsverlustreise zu verbinden.",
+          "button": "Treten Sie uns heute bei!"
+     },
+     "faq": {
+          "title": "Häufig gestellte Fragen",
+          "allQuestions": [
+               {
+                    "question": "Wie lange dauert es, die Ergebnisse der Gewichtsverlustoperation zu sehen?",
+                    "answer": "In den ersten sechs Monaten nach der Gewichtsverlustoperation können Patienten 50% ihres überschüssigen Gewichts verlieren und bereits 12 Monate nach der Operation 75% des überschüssigen Gewichts. Der Patient kann erwarten, sein/ihr ideales Körpergewicht nach eineinhalb Jahren zu erreichen. Zu diesem Zeitpunkt ist es am wichtigsten, alle Diäten und Programme zur Gewichtserhaltung zu befolgen, die vom Diätberater des Patienten angewiesen wurden."
+               },
+               {
+                    "question": "Wie verändert eine Gewichtsverlustoperation die Lebensqualität eines Patienten? ",
+                    "answer": "Zunächst verringert sich das Risiko, kardiovaskuläre Krankheiten zu entwickeln und einen Herzinfarkt zu erleiden, deutlich. Zweitens verbessern sich Atemprobleme einige Monate nach der Operation. Darüber hinaus kann der Patient körperliche Aktivitäten, die er/sie aufgrund von Fettleibigkeit einstellen musste, wieder aufnehmen. Zusätzlich verringern sich die Symptome von Säurereflux - Magensäure, die über die Speiseröhre in Richtung Hals aufsteigt. Schließlich wird ein hoher Blutzuckerspiegel unter Kontrolle gehalten."
+               },
+               {
+                    "question": "Wie viele Operationen hat Dr. Ceyhun Aydoğan bisher durchgeführt?",
+                    "answer": "Bis heute haben wir erfolgreich über 12000 Operationen durchgeführt, ohne Komplikationen zu erleben. Zusätzlich liegen unsere chirurgischen Sterblichkeitsraten bei 'null'. Dies ist hauptsächlich auf unsere chirurgische Erfahrung und unsere Bemühungen zurückzuführen, unseren Patienten die besten Dienstleistungen durch die Nutzung modernster Technologien zu bieten."
+               },
+               {
+                    "question": "Warum sollte ich eine Gewichtsverlustoperation in Betracht ziehen?",
+                    "answer": "Bariatrische Chirurgie, auch bekannt als Gewichtsverlustchirurgie, ist eine effektive und wissenschaftlich erwiesene Behandlungsoption für Personen mit übermäßigem Gewicht, die langfristigen Erfolg beim Erreichen und Halten des Gewichtsverlusts gewährleistet. Während das Erreichen von Gewichtsverlust die grundlegende Basis der bariatrischen Chirurgie bildet, ist das Hauptmotiv für die Durchführung der Operation, jede mit Fettleibigkeit verbundene medizinische Erkrankung oder Krankheit zu verhindern oder zu verbessern, die potenziell ernsthafte Gesundheitsprobleme für die Person verursachen kann."
+               },
+               {
+                    "question": "Welche langfristigen Vorteile hat eine Gewichtsverlustoperation? ",
+                    "answer": "Eine Gewichtsverlustoperation kann einer Person helfen, eine erhebliche Menge an Gewicht zu verlieren, wenn andere Methoden wie Diät und Bewegung nicht funktioniert haben, aber die Operation bietet oft weitere Vorteile. Die meisten Menschen können körperlich aktiver sein und haben eine bessere Lebensqualität. Aber am wichtigsten ist, dass eine Gewichtsverlustoperation Gesundheitszustände, die mit Fettleibigkeit zusammenhängen, erheblich verbessern kann, wie: hohen Blutdruck, Typ-2-Diabetes, hohes Cholesterin und Schlafapnoe."
+               },
+               {
+                    "question": "Ist eine Gewichtsverlustoperation sicher? Welche Risiken gibt es?",
+                    "answer": "Das Gesamtrisiko dieser Operationen liegt bei 1 %, was bedeutet, dass 1 von 100 Patienten möglicherweise eine Komplikation erlebt. Bei uns liegt diese Rate bei etwa 1 von 1000 Patienten. Unter 12000 Patienten, die eine Gewichtsverlustoperation durchgeführt haben, liegt unsere chirurgische Sterblichkeitsrate bei null."
+               },
+               {
+                    "question": "Wie hoch ist die Erfolgsquote von Gewichtsverlustoperationen?",
+                    "answer": "Laut verschiedenen medizinischen Quellen wird die Erfolgsquote von Gewichtsverlustoperationen mit 75 bis 90 % angegeben. Bis heute haben wir etwa 12000 Patienten operiert. Unsere Erfolgsquote liegt über 90%."
+               }
+          ]
+     },
+     "lastForm": {
+          "form": {
+               "title": "Do you have other questions? ",
+               "button": "Send Now",
+               "placeholder_phone": "Phone",
+               "placeholder_name": "Name",
+               "placeholder_mail": "Email (optional)",
+               "placeholder_mail_require": "Email",
+               "form_phone_validation": "Please fill a valid phone number."
+          }
+     },
+     "hospital": {
+          "title": "Unser Krankenhaus"
+     },
+     "footer": {
+          "motto": "Eine Gewichtsverlustoperation ist keine momentane Veränderung, sie ist der Beginn eines neuen Lebensstils.",
+          "phone": "+90 546 902 26 69"
+     }
+}
