@@ -1,0 +1,92 @@
+const CACHE_NAME = 'ceyhun-cache-v1'
+const STATIC_ASSETS = [
+  '/manifest.json',
+  '/images/logo.svg',
+  '/images/logo.png',
+]
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches.open(CACHE_NAME).then((cache) => {
+      return cache.addAll(STATIC_ASSETS)
+    })
+  )
+  self.skipWaiting()
+})
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys().then((keys) => {
+      return Promise.all(
+        keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))
+      )
+    })
+  )
+  self.clients.claim()
+})
+
+self.addEventListener('fetch', (event) => {
+  const { request } = event
+  const url = new URL(request.url)
+
+  if (url.origin !== self.location.origin) {
+    return
+  }
+
+  if (request.mode === 'navigate') {
+    event.respondWith(networkFirstWithFallback(request))
+    return
+  }
+
+  if (
+    request.destination === 'style' ||
+    request.destination === 'script' ||
+    request.destination === 'font' ||
+    request.destination === 'image' ||
+    request.destination === 'video'
+  ) {
+    event.respondWith(cacheFirst(request))
+    return
+  }
+
+  event.respondWith(networkFirstWithFallback(request))
+})
+
+async function cacheFirst(request) {
+  const cached = await caches.match(request)
+  if (cached) {
+    return cached
+  }
+  try {
+    const response = await fetch(request)
+    if (response.ok) {
+      const cache = await caches.open(CACHE_NAME)
+      cache.put(request, response.clone())
+    }
+    return response
+  } catch {
+    return new Response('Offline', { status: 503 })
+  }
+}
+
+async function networkFirstWithFallback(request) {
+  try {
+    const response = await fetch(request)
+    if (response.ok) {
+      const cache = await caches.open(CACHE_NAME)
+      cache.put(request, response.clone())
+    }
+    return response
+  } catch {
+    const cached = await caches.match(request)
+    if (cached) {
+      return cached
+    }
+    const cache = await caches.open(CACHE_NAME)
+    const fallbackPage = await cache.match('/')
+    if (fallbackPage) {
+      return fallbackPage
+    }
+    return new Response('Offline', { status: 503 })
+  }
+}
