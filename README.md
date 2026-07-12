@@ -1,4 +1,55 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+A Next.js 14 marketing website for Dr. Ceyhun Aydogan's bariatric surgery practice, targeting international patients in English and German. Built with React 18, Framer Motion, Swiper, and PWA support for lead generation and patient engagement.
+
+## Project Schematic
+
+```
+ceyhun-aydogan-v2/
+├── src/
+│   ├── app/                          # Next.js App Router (server-rendered pages)
+│   │   ├── layout.js                 # Root layout (Poppins font, PWA, analytics)
+│   │   ├── globals.css               # Global styles
+│   │   ├── (index)/page.js           # Homepage (English)
+│   │   └── (inside)/
+│   │       ├── (english)/            # English surgery pages
+│   │       └── (german)/             # German surgery page
+│   ├── ClientProvider/
+│   │   └── HomeClientv1.jsx          # Client-side page orchestrator
+│   ├── components/                   # 18 section components
+│   │   ├── HeroSection/              # Landing hero with CTA
+│   │   ├── AboutSection/             # Doctor bio & credentials
+│   │   ├── TestimonialsSection/      # Patient reviews
+│   │   ├── PricingSection/           # Surgery packages
+│   │   ├── FAQSection/               # Common questions
+│   │   ├── FormSection/              # Contact/lead form
+│   │   └── ...                       # +11 more sections
+│   ├── data/                         # JSON content (EN/DE, leads, phone)
+│   ├── hooks/                        # Custom React hooks
+│   ├── multistep-form/               # Multi-step intake form
+│   └── ReusableComponents/           # Shared UI (links, forms)
+├── public/
+│   ├── images/                       # Static images
+│   ├── videos/                       # Video assets
+│   ├── js/                           # Client-side scripts
+│   ├── manifest.json                 # PWA manifest
+│   └── sw.js                         # Service worker
+├── package.json
+├── next.config.js
+└── jsconfig.json
+```
+
+## Tech Stack
+
+| Layer            | Technology                          |
+| ---------------- | ----------------------------------- |
+| Framework        | Next.js 14 (App Router)             |
+| UI               | React 18, Framer Motion, Swiper     |
+| Styling          | Plain CSS (per-component)           |
+| Forms            | Custom multistep, reCAPTCHA, intl-tel-input |
+| PWA              | Service Worker, manifest.json       |
+| Analytics        | Hotjar, GTM, Zoho CRM               |
+| Image Processing | Sharp                               |
+
+## Getting Started
 
 ## Getting Started
 
